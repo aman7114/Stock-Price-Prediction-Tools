@@ -16,8 +16,6 @@ const Navbar = () => {
         </div>
         <div className="nav-links">
           <a href="#" className="nav-link active">Dashboard</a>
-          <a href="#" className="nav-link">Markets</a>
-          <a href="#" className="nav-link">Settings</a>
         </div>
       </div>
     </nav>
