@@ -1,0 +1,48 @@
+.dashboard-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 200px;
+}
+
+.input-group label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.predict-btn {
+  color: var(--neon-purple);
+  border-color: rgba(139, 92, 246, 0.5);
+}
+
+.predict-btn:hover {
+  background: rgba(139, 92, 246, 0.1);
+  border-color: var(--neon-purple);
+}
+
+.ai-btn {
+  color: var(--neon-blue);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.ai-btn:hover {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: var(--neon-blue);
+}

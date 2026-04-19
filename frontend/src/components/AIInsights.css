@@ -1,0 +1,122 @@
+.ai-insights-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.neon-icon-blue {
+  color: var(--neon-blue);
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.6));
+}
+
+.mock-tag {
+  margin-left: auto;
+  font-size: 0.7rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.recommendation-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rec-label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.rec-badge {
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+}
+
+.badge-buy {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--neon-green);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.2);
+}
+
+.badge-sell {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--neon-red);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  box-shadow: 0 0 16px rgba(239, 68, 68, 0.2);
+}
+
+.badge-hold {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--neon-yellow);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.2);
+}
+
+.reasoning-box {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1.25rem;
+  border-radius: 12px;
+  border-left: 3px solid var(--neon-blue);
+}
+
+.reasoning-box p {
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.ai-spinner {
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-top-color: var(--neon-blue);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+.loading-panel {
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  text-align: center;
+  min-height: 200px;
+}
+
+.ai-trend-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.trend-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.rec-badge {
+  transition: box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.rec-badge:hover {
+  filter: brightness(1.2);
+}
+
+.badge-buy:hover { box-shadow: 0 0 24px rgba(16, 185, 129, 0.4); }
+.badge-sell:hover { box-shadow: 0 0 24px rgba(239, 68, 68, 0.4); }
+.badge-hold:hover { box-shadow: 0 0 24px rgba(245, 158, 11, 0.4); }

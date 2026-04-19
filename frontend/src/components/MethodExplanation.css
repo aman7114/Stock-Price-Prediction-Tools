@@ -1,0 +1,38 @@
+.method-explanation-panel {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-left: 3px solid var(--neon-purple);
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.15);
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.method-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.method-header h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: white;
+}
+
+.method-icon-neon {
+  color: var(--neon-purple);
+  filter: drop-shadow(0 0 6px rgba(139, 92, 246, 0.5));
+}
+
+.method-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
